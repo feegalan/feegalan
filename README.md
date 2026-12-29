@@ -1,4 +1,4 @@
-# Olá! Este é o meu portfólio
+# Olá! Eu sou o Felipe e este é o meu portfólio
 
 Estou começando minha carreira em TI. Aqui estão projetos que já saíram do papel: um site de agência, ferramentas de automação para redes sociais e um jogo online.
 
