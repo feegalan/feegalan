@@ -1,8 +1,34 @@
-# Olá! Eu sou o Felipe e este é o meu portfólio
+# 👨🏻‍💻 Felipe
 
-Estou começando minha carreira em TI. Aqui estão projetos que já saíram do papel: um site de agência, ferramentas de automação para redes sociais e um jogo online.
+**`Desenvolvedor em formação`**
 
-**Tecnologias presentes nos projetos:** HTML, CSS, JavaScript, PHP, Python, Supabase (SQL), GitHub Actions, PWA e Vercel
+Me chamo Felipe, sou de São Paulo e estou começando minha carreira em TI. Aqui estão projetos que já saíram do papel: um site de agência, ferramentas de automação para redes sociais e um jogo online.
+
+<p align="left">
+  <a href="https://hibikiag.com.br"><img alt="Site" src="https://img.shields.io/badge/Site-hibikiag.com.br-1155ba?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.instagram.com/hibikiag/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-hibikiag-C13584?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:contato@hibikiag.com.br"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-Contato-CE4630?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+</p>
+
+---
+
+### 🤖 Linguagens e Tecnologias
+
+<p align="left">
+  <img alt="HTML" title="HTML" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;
+  <img alt="CSS" title="CSS" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />&nbsp;
+  <img alt="JavaScript" title="JavaScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;
+  <img alt="PHP" title="PHP" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />&nbsp;
+  <img alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />&nbsp;
+  <img alt="Supabase" title="Supabase" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" />&nbsp;
+  <img alt="Git" title="Git" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;
+  <img alt="GitHub Actions" title="GitHub Actions" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />&nbsp;
+</p>
+
+---
+
+### 🚀 Projetos
 
 - [Hibikiag: site da agência](#hibikiag-site-da-agência)
 - [Ferramentas de automação](#ferramentas-de-automação)
@@ -93,9 +119,3 @@ RPG idle em pixel art que roda no navegador, no computador e no celular. Está e
 - Validações no servidor para dificultar trapaças
 - Instalável no celular como aplicativo (PWA)
 - Aviso de nova versão para quem está jogando
-
----
-
-## Contato
-
-contato@hibikiag.com.br · [Instagram](https://www.instagram.com/hibikiag/) · [hibikiag.com.br](https://hibikiag.com.br)
