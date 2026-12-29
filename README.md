@@ -26,25 +26,34 @@ Site de uma agência de publicidade e social media, no ar em **[hibikiag.com.br]
 
 ## Ferramentas de automação
 
-Ambiente privado, com acesso por senha. As telas abaixo são de uma cópia sem dados reais.
+Ambiente privado, com acesso por senha. As telas abaixo mostram as ferramentas em uso.
 
 ### Agendador de Stories
 
-![Tela do agendador](img/agendador.png)
+Publica imagens e vídeos nos Stories do Instagram e em grupos do WhatsApp nos horários programados.
 
-Agenda imagens e vídeos para os Stories do Instagram e para grupos do WhatsApp, com repetição diária ou semanal, pausa e histórico de atividade. Aceita várias contas.
+![Agendador com publicações programadas](img/agendador.png)
+
+- Repetição diária ou semanal, com opção de pausar
+- Várias contas do Instagram no mesmo painel
+- Publicação automática do versículo do dia
+
+![Histórico de publicações do agendador](img/agendador-historico.png)
+
+O histórico registra cada vídeo recebido e cada publicação feita.
 
 ### Editor de vídeos curtos
 
-![Tela do editor de vídeo](img/editor.png)
+Corta pausas e respirações e cria legendas com transcrição por IA (Whisper), rodando no próprio navegador.
 
-Corta as pausas e cria legendas com transcrição por IA (Whisper), rodando no próprio navegador: o vídeo não é enviado para um servidor. Permite ajustar o estilo da legenda e exportar também o arquivo .srt.
+![Envio do vídeo no editor](img/editor-envio.png)
 
-### Fábrica de cortes
+![Revisão dos cortes e das legendas](img/editor.png)
 
-![Tela da fábrica de cortes](img/cortes.png)
-
-Recebe o link de uma live e, com um programa conectado no computador, gera cortes verticais legendados para revisar e postar.
+- Ajuste da sensibilidade dos cortes, com prévia imediata
+- Correção do texto e personalização do estilo da legenda
+- Projetos salvos, com cópia dos vídeos originais no Google Drive
+- Exportação do vídeo e do arquivo de legenda (.srt)
 
 ---
 
